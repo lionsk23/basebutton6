@@ -1,0 +1,22 @@
+export const BASED_WISHES = [
+    "✨ WAGMI: We're All Gonna Make It.",
+    "🚀 May your bags pump to the moon.",
+    "🛡️ Stay safe, stay based. No rugs today.",
+    "💎 Diamond hands always win.",
+    "🧘‍♀️ Serenity now. Charts later.",
+    "🌱 Plant seeds today, harvest forests tomorrow.",
+    "🔵 Base is for builders. You are building.",
+    "🎨 Create something beautiful today.",
+    "🤝 Help a new fren onboard to crypto.",
+    "🧠 Knowledge is the highest APY.",
+    "☕ Good Morning. Sip coffee, ship code.",
+    "🌊 Ride the wave, don't fight the tide.",
+    "🗝️ You hold the keys to your future.",
+    "🌟 Your potential is uncapped.",
+    "🧱 Brick by brick. That's how we build.",
+    "🕊️ Peace, Love, and Ethereum.",
+    "⛓️ On-chain is forever. Make it count.",
+    "👀 Look for the signal, ignore the noise.",
+    "🎢 Enjoy the ride. It's about the journey.",
+    "💙 Blue looks good on you."
+];
